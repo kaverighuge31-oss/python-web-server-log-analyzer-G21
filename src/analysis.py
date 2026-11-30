@@ -51,6 +51,8 @@ def analyze_logs(df):
     error_counts = df[df["status"] >= 400]["status"].value_counts().sort_index()
 
     total_requests = len(df)
+    # Calculate percentage distribution of HTTP status codes
+    status_percentages = ((status_counts / total_requests) * 100).round(2)
     total_errors = len(df[df["status"] >= 400])
 
     error_rate = (
@@ -147,6 +149,8 @@ def analyze_logs(df):
 
     print("\n--- Status Code Counts ---")
     print(status_counts)
+    print("\n--- Status Code Percentages ---")
+    print(status_percentages.astype(str) + "%")
     print("\n--- HTTP Method Counts (Counter) ---")
     print(dict(method_counts))
 
@@ -178,6 +182,7 @@ def analyze_logs(df):
         "traffic_per_hour": traffic_per_hour,
         "traffic_per_day": traffic_per_day,
         "status_counts": status_counts,
+        "status_percentages": status_percentages,
         "error_counts": error_counts,
         "error_rate": error_rate,
         "bandwidth_by_url": bandwidth_by_url,
