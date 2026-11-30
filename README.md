@@ -259,3 +259,16 @@ The analyzer identifies suspicious IP addresses based on patterns found in the w
 - Frequent requests from an IP address should be reviewed.
 - Flagged IP addresses are indicators for investigation, not proof of malicious activity.
 - Further monitoring and investigation are recommended before taking security action.
+
+  ## Dashboard Usage
+
+The project includes an interactive Streamlit dashboard.
+
+To launch the dashboard locally:
+
+1. Install the required packages using `pip install -r requirements.txt`.
+2. Open the project folder in the terminal.
+3. Run `streamlit run dashboard.py`.
+4. Open the local URL displayed in the terminal.
+
+The dashboard displays request statistics, traffic visualizations and suspicious IP information.
