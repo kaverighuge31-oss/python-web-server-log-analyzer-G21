@@ -272,3 +272,11 @@ To launch the dashboard locally:
 4. Open the local URL displayed in the terminal.
 
 The dashboard displays request statistics, traffic visualizations and suspicious IP information.
+
+## Troubleshooting
+
+- If a Python module is missing, install the dependencies using `pip install -r requirements.txt`.
+- If the input log file is not found, check that `data/access.log` exists.
+- If the dashboard does not start, verify that Streamlit is installed.
+- If the dashboard is already using port 8501, check the terminal for the alternative local URL.
+  
