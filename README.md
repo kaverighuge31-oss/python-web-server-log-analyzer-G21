@@ -251,3 +251,11 @@ The project demonstrates the practical use of Python, Regular Expressions, Panda
 ## 15. Resume Description
 
 Developed a log analytics tool that parses 5,000+ web server log lines with regular expressions and flags suspicious traffic using Pandas and NumPy.
+## Security Analysis Notes
+
+The analyzer identifies suspicious IP addresses based on patterns found in the web server logs.
+
+- Repeated HTTP error responses may indicate unusual activity.
+- Frequent requests from an IP address should be reviewed.
+- Flagged IP addresses are indicators for investigation, not proof of malicious activity.
+- Further monitoring and investigation are recommended before taking security action.
