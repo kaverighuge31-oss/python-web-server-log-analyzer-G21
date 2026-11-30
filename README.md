@@ -48,6 +48,7 @@ Manually analyzing these logs is time-consuming. This project automates log anal
 6. **Bandwidth Analysis:** Identifies URLs with the highest bandwidth usage.
 7. **Security Monitoring:** Detects suspicious IP addresses using repeated failed requests, attack URLs, and suspicious bot user agents.
 8. **Data Visualization:** Generates three charts for traffic, status codes, and visitor IP addresses.
+9. **HTTP Status Code Percentage Analysis:** Calculates and displays the percentage distribution of each HTTP status code.
 
 ## 6. Security Detection Rules
 
@@ -86,6 +87,7 @@ python-web-server-log-analyzer-G21/
 │   ├── main_execution5.png
 │   ├── cleaned_data.png
 │   ├── security_analysis.png
+│   ├── status_code_percentage_analysis.png
 │   ├── traffic_by_hour.png
 │   ├── status_code_distribution.png
 │   ├── top_10_visitor_ips.png
@@ -186,6 +188,9 @@ The project was successfully executed with the following results:
 ### Security Analysis Results
 ![Security Analysis](screenshots/security_analysis.png)
 
+### HTTP Status Code Percentage Analysis
+![Status Code Percentage Analysis](screenshots/status_code_percentage_analysis.png)
+
 ### Cleaned Dataset
 ![Cleaned Dataset](screenshots/cleaned_data.png)
 
@@ -260,7 +265,7 @@ The analyzer identifies suspicious IP addresses based on patterns found in the w
 - Flagged IP addresses are indicators for investigation, not proof of malicious activity.
 - Further monitoring and investigation are recommended before taking security action.
 
-  ## Dashboard Usage
+## Dashboard Usage
 
 The project includes an interactive Streamlit dashboard.
 
